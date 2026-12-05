@@ -101,3 +101,9 @@ The forecasting system uses historical statistical calculations rather than vali
 ## License
 
 Refer to the LICENSE file in the main GitHub repository.
+
+
+<!-- CIS4390-CAPSTONE-NAV -->
+## CIS 4390 Capstone
+
+- [[Capstone Index]] — academic and validation documentation (draft evidence clearly labeled)

@@ -33,3 +33,9 @@
 - [Documentation Files](https://github.com/marilturner/All-in-One/tree/main/docs)
 - [Final Report](https://github.com/marilturner/All-in-One/blob/main/docs/FINAL_REPORT.md)
 - [Commit History](https://github.com/marilturner/All-in-One/commits/main/)
+
+
+<!-- CIS4390-CAPSTONE-NAV -->
+## CIS 4390 Capstone
+
+- [[Capstone Index]] — academic and validation documentation (draft evidence clearly labeled)
